@@ -1,4 +1,4 @@
-# To insert and email address
+# To insert an email address
 ## Syntax
 [link text](mailto:email address)
 
