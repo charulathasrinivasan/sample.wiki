@@ -1,4 +1,5 @@
-# TO insert and email address
+# To insert and email address
 ## Syntax
-[caption]emailaddress
-[Mail me at]chajyoyau@gmail.com
+[link text](mailto:email address)
+
+[Mail me at](mailto:chajyoyau@gmail.com)
