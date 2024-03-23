@@ -14,4 +14,4 @@ Wickets|6|6
 Runs|173|173
 
 
-https://github.com/charulathasrinivasan/sample/blob/main/IMG_20231202_041247_246.jpg
+![Sample](https://github.com/charulathasrinivasan/sample/blob/main/IMG_20231202_041247_246.jpg)
