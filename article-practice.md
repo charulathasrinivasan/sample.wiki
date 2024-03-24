@@ -1,5 +1,10 @@
 # Article about Technical Writing
 
+Hay all This is  sssss .I ve written an article on technical writing with the guidance of chatgpt.To know more about 
+
+[Mail to me](chajyoyau@gmail.com)
+
+
 Technical writing is a specialized form of writing that communicates complex information clearly and effectively to a specific audience. It is commonly used in various fields such as engineering, science, technology, medicine, and business to document processes, procedures, instructions, and technical concepts. Here are some key aspects of technical writing:
 
 Table of Content
